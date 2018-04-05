@@ -1,0 +1,1 @@
+- Comment appelez-vous un pays dirigé par un militaire, qui a les pleins pouvoirs, où les médias sont muselés et où la seule chaîne de télévision est celle de l'Etat ?
