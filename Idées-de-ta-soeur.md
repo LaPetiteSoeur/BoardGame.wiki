@@ -1,0 +1,1 @@
+Afficher à chaque combat / question : ""En garde ma p'tite pucelle / fils d'unijambiste !"
