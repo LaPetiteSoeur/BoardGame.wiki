@@ -2,3 +2,8 @@
 - Ta meuf c’est comme une dinde sans cul, y a personne qui peut se la farcir.
 - Mes couilles sur ton nez
 - Ton père c'est un marketeux
+- Ta mère en Open source
+- Java te mettre une tarte dans ta gueule !!!
+- Ta soeur c'est comme WoW : pleins de gens payent pour aller dessus !
+- Quand jt'e vois j'me dis que tes parents on oublié le <head> ...
+- Ta copine est "bold"
