@@ -7,3 +7,5 @@
 - Ta soeur c'est comme WoW : pleins de gens payent pour aller dessus !
 - Quand jt'e vois j'me dis que tes parents on oublié le <head> ...
 - Ta copine est "bold"
+- En garde, espèce de vieille pute dégarnie !
+- C'est la piquette Jack ! Tu sais pas jouer Jack ! T'es mauvais !
